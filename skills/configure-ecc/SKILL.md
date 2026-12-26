@@ -82,7 +82,7 @@ If the user chooses niche or core + niche, continue to category selection below 
 
 ### 2b: Choose Skill Categories
 
-There are 7 selectable category groups below. The detailed confirmation lists that follow cover 45 skills across 8 categories, plus 1 standalone template. Use `AskUserQuestion` with `multiSelect: true`:
+There are 7 selectable category groups below. The detailed confirmation lists that follow cover 46 skills across 8 categories, plus 1 standalone template. Use `AskUserQuestion` with `multiSelect: true`:
 
 ```
 Question: "Which skill categories do you want to install?"
@@ -173,10 +173,11 @@ For each selected category, print the full list of skills below and ask the user
 | `x-api` | X/Twitter API integration for posting, threads, search, and analytics |
 | `crosspost` | Multi-platform content distribution with platform-native adaptation |
 
-**Category: Media Generation (2 skills)**
+**Category: Media Generation (3 skills)**
 
 | Skill | Description |
 |-------|-------------|
+| `cinematic-edit-director` | Creative direction for video edits: reference analysis, hooks, timelines, sound, type and colour, with CapCut, Premiere Pro and After Effects build steps |
 | `fal-ai-media` | Unified AI media generation (image, video, audio) via fal.ai MCP |
 | `video-editing` | AI-assisted video editing for cutting, structuring, and augmenting real footage |
 

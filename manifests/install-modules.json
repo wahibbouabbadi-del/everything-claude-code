@@ -315,6 +315,7 @@
       "kind": "skills",
       "description": "Media generation and AI-assisted editing skills.",
       "paths": [
+        "skills/cinematic-edit-director",
         "skills/fal-ai-media",
         "skills/video-editing",
         "skills/videodb"

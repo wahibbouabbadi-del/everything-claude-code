@@ -1,0 +1,48 @@
+{
+  "title": "Ovens On",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "duration": 24.0,
+  "register": { "home": "witness", "guest": "thread" },
+  "clock": "phrase",
+  "anchor": "Caption centred at 50% height; hands or round shapes sit on the same centre point",
+  "shots": [
+    { "id": "S01", "start": 0.0, "end": 2.0, "picture": "Black kitchen. A match flares and lights his face from below", "motion": "locked", "join": "cut", "techniques": ["M1", "T1", "C7"], "sound": "Match strike at frame 6, then nothing", "events_at": [0.25] },
+    { "id": "S02", "start": 2.0, "end": 4.375, "picture": "From inside the shop: empty blue street, his silhouette in the window", "motion": "locked", "join": "phrase cut", "techniques": ["J1", "M1"], "sound": "Fridge hum" },
+    { "id": "S03", "start": 4.375, "end": 6.708, "picture": "Back of his neck, apron string pulled tight", "motion": "locked", "join": "phrase cut", "techniques": ["J1"], "sound": "Cloth" },
+    { "id": "S04", "start": 6.708, "end": 7.333, "picture": "Flour drops into the bowl", "motion": "slow motion, 50%", "join": "phrase cut", "techniques": ["J1"], "sound": "Soft thud" },
+    { "id": "S05", "start": 7.333, "end": 7.958, "picture": "Water turns the flour dark", "motion": "slow motion, 50%", "join": "cut", "techniques": ["J1"], "sound": "Pour" },
+    { "id": "S06", "start": 7.958, "end": 8.542, "picture": "Salt leaves his fingers", "motion": "slow motion, 50%", "join": "cut", "techniques": ["J1"], "sound": "Grains on steel" },
+    { "id": "S07", "start": 8.542, "end": 10.375, "picture": "Dough rising under a cloth, barely moving", "motion": "creep, 3% a second", "push_pct_per_s": 3, "join": "cut", "techniques": ["J1", "M2"], "sound": "Bed falls away" },
+    { "id": "S08", "start": 10.375, "end": 13.125, "picture": "Father's old hands fold the dough, from above", "motion": "locked", "join": "phrase cut", "techniques": ["J1", "M1"], "sound": "Dough on wood" },
+    { "id": "S09", "start": 13.125, "end": 14.583, "picture": "Son's hands, same fold, same angle, same place in frame", "motion": "locked", "join": "pose match", "techniques": ["J7"], "sound": "Same fold, one beat closer" },
+    { "id": "S10", "start": 14.583, "end": 17.708, "picture": "Round oven mouth, fire inside. The push reaches it and burns to white", "motion": "creep, then exponential push in the last 14 frames", "push_pct_per_s": 4, "join": "cut", "techniques": ["M2", "M4", "J8", "J5", "S5"], "sound": "Low note enters at 16.5s, rises, stops dead on white", "flashes_at": [2.958] },
+    { "id": "S11", "start": 17.708, "end": 19.708, "picture": "The white becomes the sun over the roofs, same circle, same place", "motion": "handheld, first moving camera", "join": "shape match", "techniques": ["J6", "M3", "C6"], "sound": "Birds, first car" },
+    { "id": "S12", "start": 19.708, "end": 21.583, "picture": "A loaf is torn open, steam against window light", "motion": "handheld", "join": "phrase cut", "techniques": ["J1", "M3"], "sound": "Crust cracking" },
+    { "id": "S13", "start": 21.583, "end": 24.0, "picture": "Shutter up, first customer in silhouette. He reaches back and turns the kitchen light off", "motion": "locked again", "join": "cut", "techniques": ["M1", "J2", "S6"], "sound": "Shutter, door bell, then the switch click and silence", "events_at": [2.0] }
+  ],
+  "captions": [
+    { "text": "four in the morning", "start": 0.25, "end": 1.35, "height_pct": 2.2, "y_pct": 50, "style": "whisper" },
+    { "text": "nobody is watching", "start": 1.9, "end": 3.2, "height_pct": 2.2, "y_pct": 50, "style": "whisper" },
+    { "text": "the street is asleep", "start": 4.25, "end": 5.6, "height_pct": 2.2, "y_pct": 50, "style": "whisper" },
+    { "text": "flour", "start": 6.6, "end": 7.15, "height_pct": 2.2, "y_pct": 50, "style": "whisper" },
+    { "text": "water", "start": 7.25, "end": 7.8, "height_pct": 2.2, "y_pct": 50, "style": "whisper" },
+    { "text": "salt", "start": 7.9, "end": 8.4, "height_pct": 2.2, "y_pct": 50, "style": "whisper" },
+    { "text": "time", "start": 8.5, "end": 9.1, "height_pct": 2.2, "y_pct": 50, "style": "whisper" },
+    { "text": "my father's hands did this", "start": 10.25, "end": 12.0, "height_pct": 2.2, "y_pct": 50, "style": "whisper" },
+    { "text": "now mine do", "start": 13.0, "end": 14.1, "height_pct": 2.2, "y_pct": 50, "style": "whisper" },
+    { "text": "and when you wake up", "start": 17.75, "end": 19.1, "height_pct": 2.2, "y_pct": 50, "style": "whisper" },
+    { "text": "it's already bread", "start": 19.6, "end": 21.0, "height_pct": 2.2, "y_pct": 50, "style": "whisper" }
+  ],
+  "audio": [
+    { "layer": "voice", "start": 0.25, "end": 21.0, "cue": "Close, dry, unhurried" },
+    { "layer": "silence", "start": 1.35, "end": 1.9, "cue": "Room tone only" },
+    { "layer": "music", "start": 2.0, "end": 8.5, "cue": "One low sustained string, very quiet" },
+    { "layer": "silence", "start": 9.1, "end": 10.25, "cue": "Bed gone. Kitchen air" },
+    { "layer": "music", "start": 10.25, "end": 17.5, "cue": "String returns; second low note from 16.5s" },
+    { "layer": "drop", "start": 17.5, "end": 17.75, "cue": "Everything stops on white" },
+    { "layer": "music", "start": 17.75, "end": 23.0, "cue": "Same chord, warmer, one piano note" },
+    { "layer": "silence", "start": 23.583, "end": 24.0, "cue": "After the switch. Leads into the match on replay" }
+  ]
+}
